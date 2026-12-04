@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nebula Studio | Creative Technology Agency</title>
+  <meta name="description" content="Nebula Studio designs and builds fast, beautiful websites and digital products.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E✦%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+  <div class="cursor" id="cursor" aria-hidden="true"></div>
+  <a class="skip" href="#about">Skip to content</a>
+
+  <!-- NAVBAR -->
+  <header class="navbar" id="navbar">
+    <nav class="container nav-inner" aria-label="Main">
+      <a href="#home" class="logo">✦ Nebula<span>Studio</span></a>
+      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="menu" id="menu">
+        <li><a class="nav-link" href="#home">Home</a></li>
+        <li><a class="nav-link" href="#about">About</a></li>
+        <li><a class="nav-link" href="#services">Services</a></li>
+        <li><a class="nav-link" href="#projects">Projects</a></li>
+        <li><a class="nav-link" href="#why">Why Us</a></li>
+        <li><a class="nav-link" href="#testimonials">Reviews</a></li>
+        <li><a class="nav-link nav-cta" href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="orb orb-1"></div><div class="orb orb-2"></div><div class="orb orb-3"></div>
+      <div class="container hero-grid">
+        <div>
+          <p class="pill">Now booking projects for 2027</p>
+          <h1>We build <span class="gradient" id="typed" aria-live="off">websites</span><br>people remember.</h1>
+          <p class="lead">Nebula Studio is a small creative-technology team. We design, code and launch fast, accessible digital products for ambitious brands.</p>
+          <div class="btn-row">
+            <a href="#contact" class="btn btn-primary">Start a project</a>
+            <a href="#projects" class="btn btn-ghost">See our work</a>
+          </div>
+        </div>
+        <div class="visual" aria-hidden="true">
+          <div class="ring ring-1"></div><div class="ring ring-2"></div>
+          <div class="core"></div>
+          <div class="chip chip-1">HTML5</div><div class="chip chip-2">CSS3</div><div class="chip chip-3">JS</div>
+        </div>
+      </div>
+      <a href="#about" class="scroll-ind" aria-label="Scroll to About section"><span></span></a>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="container about-grid">
+        <div class="reveal">
+          <h2>Design that thinks.<br>Code that performs.</h2>
+          <p>We started as two friends sharing a desk and a belief: a website should feel as good as it loads. Today we blend design, engineering and storytelling to ship products that look premium and work for everyone.</p>
+          <p>No bloated templates, no heavy frameworks. Just clean, hand-built interfaces.</p>
+        </div>
+     
+<div class="stats">
+    <div class="stat glass reveal">
+        <strong data-count="7">0</strong>
+        <span>Website sections</span>
+    </div>
+
+    <div class="stat glass reveal">
+        <strong data-count="3">0</strong>
+        <span>Technologies used</span>
+    </div>
+
+    <div class="stat glass reveal">
+        <strong data-count="4">0</strong>
+        <span>Navigation interactions</span>
+    </div>
+
+    <div class="stat glass reveal">
+        <strong data-count="1">0</strong>
+        <span>Responsive website</span>
+    </div>
+</div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section alt" id="services">
+      <div class="container">
+        <h2 class="center reveal">What we do</h2>
+        <p class="center sub reveal">Three disciplines, one team.</p>
+        <div class="grid-3">
+          <article class="card service reveal" tabindex="0">
+            <span class="icon">🎨</span><h3>UI/UX design</h3>
+            <p>Research-led interfaces, design systems and prototypes that turn visitors into customers.</p>
+          </article>
+          <article class="card service reveal" tabindex="0">
+            <span class="icon">💻</span><h3>Web development</h3>
+            <p>Responsive, accessible and blazing-fast sites built with modern HTML, CSS and JavaScript.</p>
+          </article>
+          <article class="card service reveal" tabindex="0">
+            <span class="icon">🚀</span><h3>Brand &amp; growth</h3>
+            <p>Identity, copy and performance tuning so your launch lands and keeps climbing.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
+      <div class="container">
+        <h2 class="center reveal">Selected work</h2>
+        <p class="center sub reveal">Hover or focus a card to explore.</p>
+        <div class="grid-3">
+          <article class="project reveal" style="--g:linear-gradient(135deg,#7c3aed,#2563eb)" tabindex="0">
+            <h3>Orbit Finance</h3>
+            <div class="overlay"><p>A banking dashboard with real-time charts.</p><button class="btn btn-primary btn-sm" data-project="Orbit Finance">View project</button></div>
+          </article>
+          <article class="project reveal" style="--g:linear-gradient(135deg,#0891b2,#7c3aed)" tabindex="0">
+            <h3>Lumen Health</h3>
+            <div class="overlay"><p>Booking and telehealth platform for clinics.</p><button class="btn btn-primary btn-sm" data-project="Lumen Health">View project</button></div>
+          </article>
+          <article class="project reveal" style="--g:linear-gradient(135deg,#2563eb,#06b6d4)" tabindex="0">
+            <h3>Atlas Travel</h3>
+            <div class="overlay"><p>An immersive trip planner with live maps.</p><button class="btn btn-primary btn-sm" data-project="Atlas Travel">View project</button></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY US -->
+    <section class="section alt" id="why">
+      <div class="container">
+        <h2 class="center reveal">Why teams choose us</h2>
+        <div class="grid-4">
+          <div class="card reveal"><span class="icon">⚡</span><h3>Fast by default</h3><p>Lightweight code that loads in a blink.</p></div>
+          <div class="card reveal"><span class="icon">♿</span><h3>Accessible</h3><p>Keyboard friendly and screen-reader ready.</p></div>
+          <div class="card reveal"><span class="icon">📱</span><h3>Fully responsive</h3><p>Pixel-perfect from phone to ultrawide.</p></div>
+          <div class="card reveal"><span class="icon">🤝</span><h3>Clear process</h3><p>Weekly demos and honest communication.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="section" id="testimonials">
+      <div class="container narrow">
+        <h2 class="center reveal">Kind words</h2>
+        <div class="carousel glass reveal" id="carousel" aria-roledescription="carousel" aria-label="Client testimonials">
+          <div class="track" id="track" aria-live="polite">
+            <figure class="slide"><blockquote>“Our conversion rate doubled within a month. The site feels alive.”</blockquote><figcaption><b>Priya Nair</b>, CEO at Orbit Finance</figcaption></figure>
+            <figure class="slide"><blockquote>“They explained every decision and delivered a week early. Rare and wonderful.”</blockquote><figcaption><b>Daniel Reyes</b>, Founder of Lumen Health</figcaption></figure>
+            <figure class="slide"><blockquote>“Beautiful animations that never got in the way of speed. Highly recommended.”</blockquote><figcaption><b>Aisha Khan</b>, Marketing Lead at Atlas Travel</figcaption></figure>
+          </div>
+          <div class="controls">
+            <button id="prev" class="round" aria-label="Previous testimonial">‹</button>
+            <div class="dots" id="dots"></div>
+            <button id="next" class="round" aria-label="Next testimonial">›</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section alt" id="contact">
+      <div class="container narrow">
+        <h2 class="center reveal">Let’s talk</h2>
+        <p class="center sub reveal">Tell us about your idea. This demo form checks your input but has no backend, so nothing is sent.</p>
+        <form class="glass form reveal" id="form" novalidate>
+          <div class="field"><label for="name">Name</label><input id="name" name="name" type="text" autocomplete="name"><small class="error" id="name-err"></small></div>
+          <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email"><small class="error" id="email-err"></small></div>
+          <div class="field"><label for="message">Message</label><textarea id="message" name="message" rows="5"></textarea><small class="error" id="message-err"></small></div>
+          <button type="submit" class="btn btn-primary">Check my message</button>
+          <p class="success" id="success" role="status" hidden></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container foot-grid">
+      <div><a href="#home" class="logo">✦ Nebula<span>Studio</span></a><p class="muted">Creative technology, handcrafted.</p></div>
+      <nav aria-label="Footer"><a href="#about">About</a><a href="#services">Services</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
+      <div class="socials">
+        <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub">GitHub</a>
+        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">LinkedIn</a>
+        <a href="https://x.com" target="_blank" rel="noopener noreferrer" aria-label="X">X</a>
+      </div>
+    </div>
+    <p class="copy">© <span id="year">2026</span> Nebula Studio. Built for the SkillCraft Technology internship.</p>
+  </footer>
+
+  <button class="to-top" id="toTop" aria-label="Back to top">↑</button>
+  <script src="script.js"></script>
+</body>
+</html>
